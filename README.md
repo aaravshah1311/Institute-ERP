@@ -8,11 +8,12 @@
   <img src="https://img.shields.io/badge/Express.js-Web_Framework-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Status-Active-0ea5e9?style=for-the-badge" alt="Status" />
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License" />
 </p>
 
 <p align="center">
-  <a href="https://aaravshah1311.is-great.net">
-    <img src="https://img.shields.io/badge/Made%20By-Aarav%20Shah-4fd1d6?style=for-the-badge" alt="Made By Aarav Shah" />
+  <a href="https://github.com/aaravshah1311">
+    <img src="https://img.shields.io/badge/Made%20By-Aarav%20Shah-4fd1d6?style=for-the-badge&logo=github&logoColor=white" alt="Made By Aarav Shah" />
   </a>
 </p>
 
@@ -225,12 +226,20 @@ http://127.0.0.1:3000
 
 ---
 
+## 🤝 Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and follow the
+[Code of Conduct](CODE_OF_CONDUCT.md).
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
+
 ## 👤 Author
 
 **Aarav Shah**
 
-- GitHub: https://github.com/aaravshah1311/
-- Portfolio: https://aaravshah1311.is-great.net
+- GitHub: [@aaravshah1311](https://github.com/aaravshah1311)
 
 ---
 
